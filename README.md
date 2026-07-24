@@ -39,7 +39,7 @@ Deployed an isolated, dual-homed Active Directory environment (Windows Server 20
 | **Networking & Security** | TCP/IP, DNS, DHCP, Subnetting, NAT & Routing (RRAS), Network Security Fundamentals |
 | **Directory Services & Identity** | Active Directory Domain Services (AD DS), Group Policy, OU Design, User Account Provisioning, Principle of Least Privilege |
 | **Virtualization & Cloud** | Oracle VirtualBox, Virtual Machine Configuration, Virtual Network Adapters, AWS Fundamentals |
-| **Scripting & Automation** | PowerShell Administration (`ActiveDirectory` Module, User Provisioning), Git/GitHub |
+| **Scripting & Automation** | PowerShell Administration (ActiveDirectory Module, User Provisioning), Git/GitHub |
 | **IT Service & Project Management** | IT Service Management (ITSM), Incident Management, Project Lifecycle |
 
 ---
