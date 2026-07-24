@@ -1,6 +1,6 @@
 <div align="center">
 
-# Joshua Greene
+# Josh Greene
 
 **Systems Administration · IT Support · Networking**
 
